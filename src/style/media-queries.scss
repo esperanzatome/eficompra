@@ -2257,96 +2257,85 @@ display: none;
   .container .content-wrapper .contentWhithListasYActiva:has(.bloque-ampliado) .listasInactivasWrapper:hover ~ .listaActiva {
     margin-left: 0 !important;
   }
+.container .content-wrapper .listaActiva.bloque-ampliado {
+  background-color: #b3c9cf;
+  background-position: 50% 20% !important;
+  background-repeat: no-repeat !important;
+  background-size: 166% 115% !important;
+  border-radius: 14px;
+  box-shadow: 0 0 0 100vmax #000000b8, 0 15px 35px #00000080 !important;
+  height: 90vh !important; /* Corregido de 133vh para que quepa en pantalla */
+  left: 50% !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+  position: fixed !important;
+  top: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  width: 92vw !important;
+  z-index: 9999 !important;
 
- 
-  .container .content-wrapper .listaActiva.bloque-ampliado {
-   background-position: 50% 20% !important;
-        background-repeat: no-repeat !important;
-        background-size: 166% 115% !important;
-        border-radius: 14px;
-        box-shadow: 0 0 0 100vmax #000000b8, 0 15px 35px #00000080 !important;
-        height: 133vh !important;
-        left: 50% !important;
-        margin: 0 !important;
-        overflow: hidden !important;
-        padding: 0 !important;
-        position: fixed !important;
-        top: 50% !important;
-        transform: translate(-50%, -50%) !important;
-        width: 92vw !important;
-        z-index: 9999 !important;
-        background-color: #b3c9cf;
+  .columnaListaActiva .columnaListaActivaGuardada {
+    padding-top: 24% !important;
+    width: 86% !important;
+    margin: 0 auto !important;
+    height: 100% !important;
+    box-sizing: border-box !important;
+    font-size: larger !important;
+  }
 
-    .columnaListaActiva
-    .columnaListaActivaGuardada {
-      padding-top: 24% !important; 
-      width: 86% !important;
-      margin: 0 auto !important;
-      height: 100% !important;
-      box-sizing: border-box !important;
-      font-size: larger !important;
-    }
+  .columnaTitle {
+    font-size: x-large !important;
+    padding-top: 0 !important;
+  }
 
-    .columnaTitle {
-      font-size: x-large !important;
-      padding-top: 0 !important;
-    }
+  .optionsBarList {
+    display: flex !important; /* Asegura que justify-content funcione */
+    width: 100% !important;
+    justify-content: space-evenly !important;
 
-    .optionsBarList {
-      width: 100% !important;
-      justify-content: space-evenly !important;
-      button {
-        font-size: small !important;
-        padding: 4px 8px !important;
-        width: auto !important;
-      }
-    }
-
-    .listaCompra
-    .listaCompraGuardada {
-      width: 96% !important;
-      height: 75vh !important;
-      margin: 0 !important;
-    }
-
-    .listaCompraTitle {
-      width: 94% !important;
-      input {
-        font-size: x-large !important;
-      }
-    }
-
-    .listaCompraProducts {
-      height: 50vh !important;
-      width: 92% !important;
-      padding-left: 7% !important;
-      font-size: medium !important;
-      overflow-y: auto !important; 
-    }
-
-    .productSelectedName {
-      font-size: large !important;
-    }
-
-    .borrarBtn button
-    .borrarBtnGuardado {
-      width: 22px !important;
-      height: 22px !important;
-    }
-
-    .opcionesGuardarLista button {
+    button {
       font-size: small !important;
-      padding: 5px 12px !important;
-    }
-  
-
-
-   
-
-    .productSelectedName {
-      font-size: medium !important;
+      padding: 4px 8px !important;
       width: auto !important;
     }
+  }
+
+  .listaCompra .listaCompraGuardada {
+    width: 96% !important;
+    height: 75vh !important;
+    margin: 0 !important;
+  }
+
+  .listaCompraTitle {
+    width: 94% !important;
+
+    input {
+      font-size: x-large !important;
+    }
+  }
+
+  .listaCompraProducts {
+    height: 50vh !important;
+    width: 92% !important;
+    padding-left: 7% !important;
+    font-size: medium !important;
+    overflow-y: auto !important;
+  }
+
+  .productSelectedName {
+    font-size: medium !important;
+    width: auto !important;
+  }
+
+  .borrarBtn button .borrarBtnGuardado {
+    width: 22px !important;
+    height: 22px !important;
+  }
+
+  .opcionesGuardarLista button {
+    font-size: small !important;
+    padding: 5px 12px !important;
   }
 }
 
