@@ -2265,7 +2265,7 @@
         background-size: 166% 115% !important;
         border-radius: 14px;
         box-shadow: 0 0 0 100vmax #000000b8, 0 15px 35px #00000080 !important;
-        height: 90vh !important; /* Corregido de 133vh para que quepa en pantalla */
+        height: 145vh !important; 
         left: 50% !important;
         margin: 0 !important;
         overflow: hidden !important;
@@ -2276,13 +2276,16 @@
         width: 92vw !important;
         z-index: 9999 !important;
 
-        .columnaListaActiva .columnaListaActivaGuardada {
+         .columnaListaActivaGuardada {
             padding-top: 24% !important;
             width: 86% !important;
             margin: 0 auto !important;
             height: 100% !important;
             box-sizing: border-box !important;
             font-size: larger !important;
+              .listaActivaGuardada{
+                font-size: medium;
+            }
         }
 
         .columnaTitle {
@@ -2291,7 +2294,7 @@
         }
 
         .optionsBarList {
-            display: flex !important; /* Asegura que justify-content funcione */
+            display: flex !important;
             width: 100% !important;
             justify-content: space-evenly !important;
 
@@ -2317,7 +2320,7 @@
         }
 
         .listaCompraProducts {
-            height: 50vh !important;
+            height: 64vh !important;
             width: 92% !important;
             padding-left: 7% !important;
             font-size: medium !important;
