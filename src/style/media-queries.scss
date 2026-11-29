@@ -2260,37 +2260,35 @@ display: none;
 
  
   .container .content-wrapper .listaActiva.bloque-ampliado {
-    position: fixed !important;
-    top: 50% !important;
-    left: 50% !important;
-    transform: translate(-50%, -50%) !important;
-    width: 92vw !important;
-    height: 82vh !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    z-index: 9999 !important;
-    
- 
-    background-size: 195% 135% !important;
-    background-position: 50% 20% !important;
-    background-repeat: no-repeat !important;
-    
-    border-radius: 14px;
-    box-shadow: 0 0 0 100vmax rgba(0, 0, 0, 0.72), 0 15px 35px rgba(0, 0, 0, 0.5) !important;
-    overflow: hidden !important; 
+   background-position: 50% 20% !important;
+        background-repeat: no-repeat !important;
+        background-size: 166% 115% !important;
+        border-radius: 14px;
+        box-shadow: 0 0 0 100vmax #000000b8, 0 15px 35px #00000080 !important;
+        height: 133vh !important;
+        left: 50% !important;
+        margin: 0 !important;
+        overflow: hidden !important;
+        padding: 0 !important;
+        position: fixed !important;
+        top: 50% !important;
+        transform: translate(-50%, -50%) !important;
+        width: 92vw !important;
+        z-index: 9999 !important;
+        background-color: #b3c9cf;
 
-    .columnaListaActiva,
+    .columnaListaActiva
     .columnaListaActivaGuardada {
       padding-top: 24% !important; 
       width: 86% !important;
       margin: 0 auto !important;
       height: 100% !important;
       box-sizing: border-box !important;
-      font-size: medium !important;
+      font-size: larger !important;
     }
 
     .columnaTitle {
-      font-size: large !important;
+      font-size: x-large !important;
       padding-top: 0 !important;
     }
 
@@ -2304,10 +2302,10 @@ display: none;
       }
     }
 
-    .listaCompra,
+    .listaCompra
     .listaCompraGuardada {
-      width: 100% !important;
-      height: auto !important;
+      width: 96% !important;
+      height: 75vh !important;
       margin: 0 !important;
     }
 
@@ -2319,9 +2317,9 @@ display: none;
     }
 
     .listaCompraProducts {
-      height: 40vh !important;
+      height: 50vh !important;
       width: 92% !important;
-      padding-left: 10% !important;
+      padding-left: 7% !important;
       font-size: medium !important;
       overflow-y: auto !important; 
     }
@@ -2343,11 +2341,7 @@ display: none;
   }
 
 
-    .listaCompraProducts {
-      height: auto !important;
-      max-height: 22vh !important;
-      font-size: medium !important;
-    }
+   
 
     .productSelectedName {
       font-size: medium !important;
@@ -2357,6 +2351,30 @@ display: none;
 
 
 @media(max-width:360px){
+        .container .content-wrapper .listaActiva.bloque-ampliado{
+            height: 183vh !important;
+            background-size: 178% 115% !important;
+            .columnaListaActivaGuardada{
+                padding-top: 38% !important;
+                .columnaTitle{
+                    font-size: larger;
+                }
+                .listaActivaGuardada{
+                    font-size: medium;
+                    width: 100%;
+                     .listaCompraGuardada{
+                width: 100% !important;
+            }
+                }
+                
+            }
+            .listaCompraTitle input {
+        font-size: larger;
+    }
+           .listaCompraProducts{
+               height: 99vh !important;
+           }
+        }
 .container .content-wrapper {
     .voiceButton{
     height: 20px;
