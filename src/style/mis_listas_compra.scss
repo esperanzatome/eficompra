@@ -954,6 +954,8 @@ font-size: small;
             width: auto;
             height: fit-content;
             border-top: none;
+              display: flex;
+    justify-content: space-evenly;
             button{
              font-size: x-small;
                 background: #c5bcc5;
