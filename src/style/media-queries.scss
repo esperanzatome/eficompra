@@ -2663,33 +2663,7 @@
         margin-bottom: -5%;
         .listasInactivasWrapper{
             height: 506px;
-            .bloque-ampliado{
-                height: 94vh !important;
-                .listasGuardadas{
-                    overflow-y: scroll;
-                    height: 588px;
-                    div {
-                        .listaCompra{
-                            width: auto;
-                            .listaCompraTitle{
-                                padding-left: 2%;
-                            }
-                            .listaCompraFecha{
-                                padding-left: 1%;
-                            }
-                            .listaCompraProducts{
-                                padding-left: 12%;
-                            }
-                        }
-                        .listaCompraCompartida{
-                            width: auto;
-                            .listaCompraProducts{
-                                padding-left: 12%;
-                            }
-                        }
-                    }
-                }
-            }
+          
             .columnaTitle{
                 font-size: small;
             }
@@ -2752,6 +2726,33 @@
                         }
                     }
                 }
+                .listasInactivasWrapper .bloque-ampliado{
+                height: 94vh !important;
+                .listasGuardadas{
+                    overflow-y: scroll;
+                    height: 588px;
+                    div {
+                        .listaCompra{
+                            width: auto;
+                            .listaCompraTitle{
+                                padding-left: 2%;
+                            }
+                            .listaCompraFecha{
+                                padding-left: 1%;
+                            }
+                            .listaCompraProducts{
+                                padding-left: 12%;
+                            }
+                        }
+                        .listaCompraCompartida{
+                            width: auto;
+                            .listaCompraProducts{
+                                padding-left: 12%;
+                            }
+                        }
+                    }
+                }
+        }
             }
         }
         .columnaCentral {
