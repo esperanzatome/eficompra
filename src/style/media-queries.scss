@@ -2326,6 +2326,11 @@
                 #compradoCheck{
                     height: 13px;
                 }
+                  #compradoCheck:checked~.listaCompraGuardada{
+                    width: 366px;
+                    padding-left: 0%;
+                    justify-self: center;
+                }
                .listaCompra{
                     width: 367px;
                     padding-left: 8%;
