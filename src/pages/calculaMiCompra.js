@@ -12,7 +12,7 @@ import { io } from 'socket.io-client';
 library.add(faTrash, faSpinner);
 
 
-export default class calculaMiCompra extends Component {
+export default class CalculaMiCompra extends Component {
   
   constructor(props) {
     super()
