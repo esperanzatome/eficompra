@@ -61,6 +61,11 @@ export default class CalculaMiCompra extends Component {
       usersAliasCompartidos: usersAliasCompartidosArr
     
   })
+    console.log(this.state.miListaCompraId)
+    console.log(this.state.productSelected)
+    console.log(this.state.listaTitle)
+    console.log(this.state.usersIdCompartidos)
+    console.log(this.state.usersAliasCompartidos)
   }
      teclaEnter = (event, accionAceptar) => {
           const esTeclaEnter = 
@@ -78,7 +83,7 @@ export default class CalculaMiCompra extends Component {
             }
           }
         }
-  
+  /*
         handleDeleteGuardado(event){
                       let listaProducts
                       let product= event.target.value
@@ -281,6 +286,7 @@ export default class CalculaMiCompra extends Component {
 
       
     }
+    */
   /*
     handleNotificaciones(event){
 
@@ -623,7 +629,7 @@ recuperarNotificacionesFlujo(listasInactivas, notificaciones) {
         let notificacionesLista=this.state.notificacionesLista;
         let notificacionesButton=this.state.notificacionesButton;
         let productSelected=this.state.productSelected;   
-      
+      /*
         let listaActiva= 
                           <div>
                               <div className="columnaListaActivaGuardada">
@@ -722,7 +728,7 @@ recuperarNotificacionesFlujo(listasInactivas, notificaciones) {
                                       })}
                               </div>    
                           </div>
-                          
+                          */
           if(this.state.notificacionesLista!=""){
                             notificacionesButton=""
             }   
