@@ -8,7 +8,7 @@ import HacerCompraCopyToShare from './pages/hacer_compra_copytoshare';
 import HacerListaCompraTodos from './pages/hacer_lista_compra/hacer_lista_compra_todos';
 import MisListasDeLaCompra from './pages/hacer_lista_compra/mis_listas_compra';
 import ListaCompraCompartir from './pages/listaCompraCompartir';
-import calculaMiCompra from './pages/calculaMiCompra';
+import CalculaMiCompra from './pages/calculaMiCompra';
 import Home from './pages/home';
 import { library } from "@fortawesome/fontawesome-svg-core";
 import { faTrash, faSignOutAlt, faShareNodes } from "@fortawesome/free-solid-svg-icons";
