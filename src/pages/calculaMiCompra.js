@@ -7,7 +7,7 @@ import { faTrash, faSpinner, faTruckFieldUn } from "@fortawesome/free-solid-svg-
 import { toBeEnabled, toHaveAccessibleDescription, toHaveAccessibleErrorMessage } from "@testing-library/jest-dom/matchers";
 import { io } from 'socket.io-client';
 
-import carritoImg from '../../carrito-de-compras.png';
+
 
 library.add(faTrash, faSpinner);
 
