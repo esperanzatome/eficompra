@@ -60,6 +60,7 @@ export default class CalculaMiCompra extends Component {
       usersIdCompartidos: usersIdCompartidosArr,
       usersAliasCompartidos: usersAliasCompartidosArr
     
+  })
   }
      teclaEnter = (event, accionAceptar) => {
           const esTeclaEnter = 
