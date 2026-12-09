@@ -36,7 +36,7 @@ export default class CalculaMiCompra extends Component {
    
             this.handleNotificaciones=this.handleNotificaciones.bind(this)
             this.handleAceptarNotificaciones=this.handleAceptarNotificaciones.bind(this)
-      this.handleBeforeUnload = this.handleBeforeUnload.bind(this);
+    
           
      
         this.teclaEnter=this.teclaEnter.bind(this);
