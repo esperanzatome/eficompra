@@ -77,7 +77,7 @@ export default class CalculaMiCompra extends Component {
             }
           }
         }
-  /*
+  
         handleDeleteGuardado(event){
                       let listaProducts
                       let product= event.target.value
@@ -280,6 +280,7 @@ export default class CalculaMiCompra extends Component {
 
       
     }
+  /*
     handleNotificaciones(event){
 
               let notificaciones=[]
@@ -491,10 +492,11 @@ recuperarNotificacionesFlujo(listasInactivas, notificaciones) {
 
 
 
-
+*/
     
       componentDidMount() {
-    
+        this.getList();
+    /*
       this.socket.on('privilegiosRevocados', (data) => {
         console.log(`Los privilegios del usuario ${data.userId} han sido revocados.`);
         
@@ -564,9 +566,9 @@ recuperarNotificacionesFlujo(listasInactivas, notificaciones) {
           this.socket.off('notificacionEnviada');
         }
       };
-     
+     */
       }
-
+/*
     componentWillUnmount() {
         this.socketCleanup(); 
       
