@@ -60,6 +60,7 @@ this.recuperarNotificacionesFlujo= this.recuperarNotificacionesFlujo.bind(this);
             }
           }
         }
+  /*
         handleDeleteGuardado(event){
                       let listaProducts
                       let product= event.target.value
@@ -569,7 +570,7 @@ recuperarNotificacionesFlujo(listasInactivas, notificaciones) {
 }
 
       
-    
+    */
 
       
 
@@ -602,6 +603,7 @@ recuperarNotificacionesFlujo(listasInactivas, notificaciones) {
         let notificacionesLista=this.state.notificacionesLista;
         let notificacionesButton=this.state.notificacionesButton;
         let productSelected=this.state.productSelected;   
+      /*
         let listaActiva= 
                           <div>
                               <div className="columnaListaActivaGuardada">
@@ -700,6 +702,7 @@ recuperarNotificacionesFlujo(listasInactivas, notificaciones) {
                                       })}
                               </div>    
                           </div>
+                          */
           if(this.state.notificacionesLista!=""){
                             notificacionesButton=""
             }   
@@ -743,7 +746,7 @@ recuperarNotificacionesFlujo(listasInactivas, notificaciones) {
                                       </div>
                                   </div>
                                     
-                                      {listaActiva}
+                                      {//listaActiva}
                                      <div className="optionsBar">
                                                 <button className="unComercioBtn"value="exit">
                                             Tu compra más económica en un solo comercio.
