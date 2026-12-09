@@ -24,7 +24,7 @@ export default class CalculaMiCompra extends Component {
             notificacionesAceptadas:false,
             pageTitle: "Calcula mi compra",
             miListaCompraId:"",
-            listaCompraTitle:[],
+            listaCompraTitle:["Mi lista de la compra"],
             usersAliasCompartidos:[],
            
                 
@@ -33,7 +33,7 @@ export default class CalculaMiCompra extends Component {
         transports: ['websocket'], 
         upgrade: false
       })
-   
+   this.getList=this.getList.bind(this)
             //this.handleNotificaciones=this.handleNotificaciones.bind(this)
             //this.handleAceptarNotificaciones=this.handleAceptarNotificaciones.bind(this)
     
@@ -43,6 +43,23 @@ export default class CalculaMiCompra extends Component {
      
 //this.recuperarNotificacionesFlujo= this.recuperarNotificacionesFlujo.bind(this);
 
+  }
+  getList(){
+    let listaId=localStorage.getItem("miListaCompraId")
+    let productSelected=localStorage.getItem("productSelected")
+    let productsArr = productSelected.split(",");
+    let listaTitle=localStorage.getItem("listaTitle")
+    let usersIdCompartidos=localStorage.getItem("usersIdCompartidos")
+    let usersIdCompartidosArr=usersIdCompartidos.split(",")
+    let usersAliasCompartidos=localStorage.getItem("usersAliasCompartidos")
+    let usersAliasCompartidosArr=usersAliasCompartidos.split(",")
+    this.setState({
+      miListaCompraId: listaId,
+      productSelected:productsArr,
+      listaTitle:[listaTitle],
+      usersIdCompartidos: usersIdCompartidosArr,
+      usersAliasCompartidos: usersAliasCompartidosArr
+    
   }
      teclaEnter = (event, accionAceptar) => {
           const esTeclaEnter = 
@@ -603,12 +620,12 @@ recuperarNotificacionesFlujo(listasInactivas, notificaciones) {
         let notificacionesLista=this.state.notificacionesLista;
         let notificacionesButton=this.state.notificacionesButton;
         let productSelected=this.state.productSelected;   
-      /*
+      
         let listaActiva= 
                           <div>
                               <div className="columnaListaActivaGuardada">
                                      
-                                      {this.state.comprado.map(i=>{
+                                      {this.state.listaCompraTitle.map(i=>{
                                       
                                           
                                             if(this.state.usersAliasCompartidos.length===0){
@@ -702,7 +719,7 @@ recuperarNotificacionesFlujo(listasInactivas, notificaciones) {
                                       })}
                               </div>    
                           </div>
-                          */
+                          
           if(this.state.notificacionesLista!=""){
                             notificacionesButton=""
             }   
@@ -745,7 +762,7 @@ recuperarNotificacionesFlujo(listasInactivas, notificaciones) {
                                           </div>
                                       </div>
                                   </div>
-                                    
+                                    {content}
                                       {/*listaActiva*/}
                                      <div className="optionsBar">
                                                 <button className="unComercioBtn"value="exit">
