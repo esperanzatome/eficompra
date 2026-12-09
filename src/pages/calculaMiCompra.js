@@ -34,14 +34,14 @@ export default class CalculaMiCompra extends Component {
         upgrade: false
       })
    
-            this.handleNotificaciones=this.handleNotificaciones.bind(this)
-            this.handleAceptarNotificaciones=this.handleAceptarNotificaciones.bind(this)
+            //this.handleNotificaciones=this.handleNotificaciones.bind(this)
+            //this.handleAceptarNotificaciones=this.handleAceptarNotificaciones.bind(this)
     
           
      
         this.teclaEnter=this.teclaEnter.bind(this);
      
-this.recuperarNotificacionesFlujo= this.recuperarNotificacionesFlujo.bind(this);
+//this.recuperarNotificacionesFlujo= this.recuperarNotificacionesFlujo.bind(this);
 
   }
      teclaEnter = (event, accionAceptar) => {
