@@ -746,7 +746,7 @@ recuperarNotificacionesFlujo(listasInactivas, notificaciones) {
                                       </div>
                                   </div>
                                     
-                                      {//listaActiva}
+                                      {/*listaActiva*/}
                                      <div className="optionsBar">
                                                 <button className="unComercioBtn"value="exit">
                                             Tu compra más económica en un solo comercio.
