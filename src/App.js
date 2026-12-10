@@ -65,6 +65,7 @@ function App() {
           <Route path="/registro"element={<Registro/>}/>
           <Route path="/login"element={<Login/>}/>
           <Route path="/mis_listas_compra"element={<MisListasDeLaCompra/>}/>
+          <Route path="/calculaMiCompra"element={<CalculaMiCompra/>}/>
           <Route path="/listaCompraCompartir/:listadelacompra/:alias" element={<ListaCompraCompartir/>}/>
          <Route path="*" element={<NoMatch />} />
 
