@@ -762,7 +762,7 @@ recuperarNotificacionesFlujo(listasInactivas, notificaciones) {
     </div>
   </div>      
                 
-              </div>
+        
           
        
         let notificacionesLista=this.state.notificacionesLista;
