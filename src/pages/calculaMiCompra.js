@@ -633,10 +633,7 @@ recuperarNotificacionesFlujo(listasInactivas, notificaciones) {
                           <div>
                               <div className="columnaListaActivaGuardada">
                                      
-                                      {this.state.listaCompraTitle.map(i=>{
-                                      
-                                          
-                                            if(this.state.usersAliasCompartidos.length===0){
+                                    { if(this.state.usersAliasCompartidos.length===0){
                                     
                                               return(
                                                   <div className="listaActivaGuardada">
@@ -723,8 +720,7 @@ recuperarNotificacionesFlujo(listasInactivas, notificaciones) {
                                                 </div>
                                               )
                                             }
-                                      
-                                      })}
+                                          }
                               </div>    
                           </div>
                           
