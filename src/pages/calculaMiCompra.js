@@ -633,94 +633,60 @@ recuperarNotificacionesFlujo(listasInactivas, notificaciones) {
                           <div>
                               <div className="columnaListaActivaGuardada">
                                      
-                                    { if(this.state.usersAliasCompartidos.length===0){
-                                    
-                                              return(
-                                                  <div className="listaActivaGuardada">
-                                                   
-                                                    <div className="listaCompraGuardada">
-                                        
-                                                            <div className="listaCompraTitle">
-                                          
-                                                             {this.state.listaCompraTitle[0]}
-                                                            </div>
-                                        
-                                                            <div className="listaCompraProducts">
-                                                                {productSelected.map(i=>{
-                                                                    return(
-                                                                                    <div className="productSelected">
-                                                                                        <div className="productSelectedName">
-                                                                                          {i} 
-                                                                                        </div>
-                                                                                      <div className="borrarBtn">
-                                                                                        <button className="borrarBtnGuardado"value={i} onClick={this.handleDeleteGuardado}></button>
-                                                                                      </div>
-                                                                                    </div>
-                                                                          )
-                                                                })}
-                                          
-                                                            </div>
-                                                             
-                                                    </div>
-                                                  </div>
-                                              )
-                                            }else{
-                                              return(
-                                                <div className="listaActivaCompartida">
-                                                 
-                                                    <div className="compartida">
-                                                      <div className="compartidaTitle">Compartida</div>
-                                                      <div className="compartidaUsers">
-                                                        {this.state.usersAliasCompartidos.map(i=>{
-                                                          return(
-                                                            <div>{i}</div>
-                                                          )
-                                                          
-                                                        })}
-                                                      </div>
+                                   {this.state.usersAliasCompartidos.length === 0 ? (
+  <div className="listaActivaGuardada">
+    <div className="listaCompraGuardada">
+      <div className="listaCompraTitle">
+        {this.state.listaCompraTitle[0]}
+      </div>
+      <div className="listaCompraProducts">
+        {productSelected.map((i, index) => (
+          <div className="productSelected" key={index}>
+            <div className="productSelectedName">{i}</div>
+            <div className="borrarBtn">
+              <button
+                className="borrarBtnGuardado"
+                value={i}
+                onClick={this.handleDeleteGuardado}
+              ></button>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+) : (
+  <div className="listaActivaCompartida">
+    <div className="compartida">
+      <div className="compartidaTitle">Compartida</div>
+      <div className="compartidaUsers">
+        {this.state.usersAliasCompartidos.map((i, index) => (
+          <div key={index}>{i}</div>
+        ))}
+      </div>
+    </div>
+    <div className="listaCompraGuardada">
+      <div className="listaCompraTitle">
+        {this.state.listaCompraTitle[0]}
+      </div>
+      <div className="listaCompraProducts">
+        {productSelected.map((i, index) => (
+          <div className="productSelected" key={index}>
+            <div className="productSelectedName">{i}</div>
+            <div className="borrarBtn">
+              <button
+                className="borrarBtnGuardado"
+                value={i}
+                onClick={this.handleDeleteGuardado}
+              ></button>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+)}
 
-                                                    </div>
-                                                  <div className="listaCompraGuardada" >
-                                          
-                                                    <div className="listaCompraTitle">
-                                                     {this.state.listaCompraTitle[0]}
-                                                            
-                                                    </div>
-                                                
-                                                    <div className="listaCompraProducts">
-                                                      {productSelected.map(i=>{
-                                                        return(
-                                                          <div className="productSelected">
-                                                        <div className="productSelectedName">
-                                                          {i} 
-                                                        </div>
-                                                      <div className="borrarBtn">
-                                                        <button className="borrarBtnGuardado"value={i} onClick={this.handleDeleteGuardado}></button>
-                                                      </div>
-                                                      </div>
-                                                        )
-                                                      })}
-                                                
-                                                
-                                                  
-                                              
-                                            
-                                            
-                                        
-                                      
-                                        
-                                                      
-                                                    
-                                              
-                                                
-                                                
-                                                    </div>
-                                                 
-                                                  </div>
-                                                </div>
-                                              )
-                                            }
-                                          }
                               </div>    
                           </div>
                           
