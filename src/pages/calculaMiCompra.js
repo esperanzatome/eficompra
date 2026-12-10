@@ -13,60 +13,53 @@ library.add(faTrash, faSpinner);
 
 
 export default class CalculaMiCompra extends Component {
-  
   constructor(props) {
-    super()
-  
-        this.state={
-            notificaciones:"",
-            notificacionesButton:"",
-            notificacionesLista:"",
-            notificacionesAceptadas:false,
-            pageTitle: "Calcula mi compra",
-            miListaCompraId:"",
-            listaCompraTitle:["Mi lista de la compra"],
-            usersAliasCompartidos:[],
-           
-                
-        }
-      this.socket= io("https://eficompraserver.onrender.com",{
-        transports: ['websocket'], 
-        upgrade: false
-      })
-   this.getList=this.getList.bind(this)
-            //this.handleNotificaciones=this.handleNotificaciones.bind(this)
-            //this.handleAceptarNotificaciones=this.handleAceptarNotificaciones.bind(this)
-    
-          
-     
-        this.teclaEnter=this.teclaEnter.bind(this);
-     
-//this.recuperarNotificacionesFlujo= this.recuperarNotificacionesFlujo.bind(this);
+  super(props);
 
-  }
-  getList(){
-    let listaId=localStorage.getItem("miListaCompraId")
-    let productSelected=localStorage.getItem("productSelected")
-    let productsArr = productSelected.split(",");
-    let listaTitle=localStorage.getItem("listaTitle")
-    let usersIdCompartidos=localStorage.getItem("usersIdCompartidos")
-    let usersIdCompartidosArr=usersIdCompartidos.split(",")
-    let usersAliasCompartidos=localStorage.getItem("usersAliasCompartidos")
-    let usersAliasCompartidosArr=usersAliasCompartidos.split(",")
-    this.setState({
-      miListaCompraId: listaId,
-      productSelected:productsArr,
-      listaTitle:[listaTitle],
-      usersIdCompartidos: usersIdCompartidosArr,
-      usersAliasCompartidos: usersAliasCompartidosArr
-    
-  })
-    console.log(this.state.miListaCompraId)
-    console.log(this.state.productSelected)
-    console.log(this.state.listaTitle)
-    console.log(this.state.usersIdCompartidos)
-    console.log(this.state.usersAliasCompartidos)
-  }
+  this.state = {
+    notificaciones: "",
+    notificacionesButton: "",
+    notificacionesLista: "",
+    notificacionesAceptadas: false,
+    pageTitle: "Calcula mi compra",
+    miListaCompraId: "",
+    listaCompraTitle: ["Mi lista de la compra"],
+    usersAliasCompartidos: [],
+    usersIdCompartidos: [],
+    productSelected: [] 
+  };
+
+  this.socket = io("https://onrender.com", {
+    transports: ["websocket"],
+    upgrade: false
+  });
+
+  this.getList = this.getList.bind(this);
+  this.teclaEnter = this.teclaEnter.bind(this);
+}
+
+getList() {
+  const listaId = localStorage.getItem("miListaCompraId") || "";
+  const productSelected = localStorage.getItem("productSelected");
+  const listaTitle = localStorage.getItem("listaTitle") || "Mi lista de la compra";
+  const usersIdCompartidos = localStorage.getItem("usersIdCompartidos");
+  const usersAliasCompartidos = localStorage.getItem("usersAliasCompartidos");
+
+
+  const productsArr = productSelected ? productSelected.split(",") : [];
+  const usersIdCompartidosArr = usersIdCompartidos ? usersIdCompartidos.split(",") : [];
+  const usersAliasCompartidosArr = usersAliasCompartidos ? usersAliasCompartidos.split(",") : [];
+
+  this.setState({
+    miListaCompraId: listaId,
+    productSelected: productsArr,
+    listaCompraTitle: [listaTitle], 
+    usersIdCompartidos: usersIdCompartidosArr,
+    usersAliasCompartidos: usersAliasCompartidosArr
+  });
+}
+
+
      teclaEnter = (event, accionAceptar) => {
           const esTeclaEnter = 
             event.key === 'Enter' || 
